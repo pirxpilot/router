@@ -1,4 +1,9 @@
 
+2.0.4 / 2026-12-18
+==================
+
+ * fix URLPattern matching with relative paths - needed for node 26.15.1
+
 2.0.3 / 2026-02-07
 ==================
 
